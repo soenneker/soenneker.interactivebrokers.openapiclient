@@ -2,7 +2,7 @@
   "descriptionHash": "EC0108A1A31B4E877FC5D1228742A5C3254434515F3A70587627E7D90AE9CAC9F31FE1AA3A267A00A1AAF7B90C1C44A46B18F781E0E5701AB1486004E77176D1",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "InteractiveBrokersOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.InteractiveBrokers.OpenApiClient",
